@@ -15,5 +15,6 @@
 * [客户端架构](https://github.com/xalanq/PiLibrary/wiki/客户端架构)
 * [服务端架构](https://github.com/xalanq/PiLibrary/wiki/服务端架构)
 * [网络通信](https://github.com/xalanq/PiLibrary/wiki/网络通信)
+* [数据库存储](https://github.com/xalanq/PiLibrary/wiki/数据库存储)
 * [统计与分工](https://github.com/xalanq/PiLibrary/wiki/统计与分工)
 
